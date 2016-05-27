@@ -14,7 +14,7 @@ After logging in as an admin, you will be viewing the dashboard.
 ##To Modify a Group
 From 'Manage Groups', click the edit button next to the group you choose to modify. You will have the option to edit the name of the group or change which groups are visible.
 
-##To Add the Profile Fields
+##To Add Profile Fields
 * These are the 'about' fields users can optionally list on their profile.
 * You can add new fields and modify titles.
 
