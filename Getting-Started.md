@@ -31,4 +31,6 @@ From 'Manage Groups', click the edit button next to the group you choose to modi
    * note: A user can belong to multiple groups. Pay attention to the checkboxes!
 
 * To Modify a User
-1. 
+1. Click 'View Users'
+2. Click on the user's name to redirect to their page
+3. Click 'Edit Profile' on the upper right corner to modify the user
