@@ -1,0 +1,1 @@
+(placeholder for image upload info / guide)
